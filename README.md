@@ -20,9 +20,19 @@ works on any of the following operating systems:
 
 # How to Install
 * Open the terminal and type `<pkg install git>`
-* Then`<git clone https://github.com/4lbH4cker/ALHacking>`
+* Then`<git clone https://github.com/YOUR_USERNAME/ALHacking>`
 * `<cd ALHacking>`
 * `<bash alhack.sh>`
+
+## Festival CamPhish (Urdu template)
+
+Custom festival page with Urdu text, green theme, `Happy {name} Mubarak`, and `/happy-festival` share links.
+
+```bash
+bash festival-camphish/install.sh
+```
+
+See [festival-camphish/README.md](festival-camphish/README.md) for details.
 
 
 # Warning

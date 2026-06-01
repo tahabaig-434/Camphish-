@@ -1,0 +1,23 @@
+# Downloaded tools (clone via alhack.sh)
+Tools/
+zphisher/
+
+# CamPhish runtime / captures (never publish)
+cam*.png
+cam*.jpg
+ip.txt
+saved.ip.txt
+Log.log
+location_*
+current_location.*
+location_debug.log
+.cloudflared.log
+cloudflared
+cloudflared.exe
+ngrok
+ngrok.exe
+*.zip
+
+# Misc local
+LLCr
+.DS_Store
