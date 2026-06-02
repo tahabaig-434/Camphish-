@@ -20,7 +20,7 @@ works on any of the following operating systems:
 
 # How to Install
 * Open the terminal and type `<pkg install git>`
-* Then`<git clone https://github.com/YOUR_USERNAME/ALHacking>`
+* Then`<git clone https://github.com/tahabaig-434/Camphish->`
 * `<cd ALHacking>`
 * `<bash alhack.sh>`
 

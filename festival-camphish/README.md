@@ -9,9 +9,11 @@ Custom **Festival Wishing** template for [CamPhish](https://github.com/techchipn
 
 ## Install
 
-From ALHacking root:
+From this repo root:
 
 ```bash
+git clone https://github.com/tahabaig-434/Camphish-.git
+cd Camphish-
 git clone https://github.com/techchipnet/CamPhish.git Tools/CamPhish
 bash festival-camphish/install.sh
 cd Tools/CamPhish
